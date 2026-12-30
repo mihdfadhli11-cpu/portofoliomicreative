@@ -1,0 +1,1545 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Mi Creative — Desain Rapi &amp; Video Siap Tayang | Ahmad Mihad Fadhli Robby</title>
+  <link rel="canonical" href="https://portofoliomihad.netlify.app/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111111'/%3E%3Ccircle cx='20' cy='32' r='8' fill='%23FF5A1F'/%3E%3Cpath d='M34 44V20h6l6 11 6-11h6v24h-6V30l-6 10-6-10v14z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+  <meta name="description" content="Desain rapi dan video siap tayang untuk brand-mu. Portofolio Mi Creative (Ahmad Mihad Fadhli Robby) — Desainer Grafis Sosial Media &amp; Video Editor di Malang untuk brand, edukasi, properti, travel umroh, dan MUA.">
+  <meta name="keywords" content="Mi Creative, Ahmad Mihad Fadhli Robby, Desainer Grafis Malang, Video Editor Malang, Jasa Desain Sosial Media, Travel Umroh, Feed Instagram, Poster Event, Editing Video Reels, Talking-Head Video Editor, CapCut, Canva, Affinity, OBS Studio">
+  <meta name="author" content="Ahmad Mihad Fadhli Robby - Mi Creative">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Mi Creative">
+  <meta property="og:url" content="https://portofoliomihad.netlify.app/">
+  <meta property="og:title" content="Mi Creative — Desain Rapi dan Video Siap Tayang untuk Brand-mu">
+  <meta property="og:description" content="Membantu brand, edukasi, properti, travel umroh, dan MUA membangun visual media sosial yang konsisten serta video talking-head dan reels yang menarik.">
+  <meta property="og:image" content="https://portofoliomihad.netlify.app/assets/img/hero/mihad-hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mi Creative — Desain Rapi dan Video Siap Tayang untuk Brand-mu">
+  <meta name="twitter:description" content="Membantu brand, edukasi, properti, travel umroh, dan MUA membangun visual media sosial yang konsisten serta video talking-head dan reels yang menarik.">
+  <meta name="twitter:image" content="https://portofoliomihad.netlify.app/assets/img/hero/mihad-hero.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Mi Creative",
+    "alternateName": "Ahmad Mihad Fadhli Robby",
+    "url": "https://portofoliomihad.netlify.app/",
+    "telephone": "+6281399446477",
+    "sameAs": ["https://www.instagram.com/mihadfadhli/"],
+    "description": "Desain rapi dan video siap tayang untuk brand-mu. Membantu brand, edukasi, properti, travel umroh, dan MUA membangun visual media sosial yang konsisten serta video talking-head dan reels yang menarik.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Malang",
+      "addressRegion": "Jawa Timur",
+      "addressCountry": "ID"
+    },
+    "knowsAbout": ["Social Media Design", "Talking-Head Video Editing", "Vertical Reels", "Poster & Banner Event", "Live Streaming Dasar", "CapCut", "Canva", "Affinity", "OBS Studio"]
+  }
+  </script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              orange: '#FF5A1F',
+              orangeDeep: '#E04310',
+              dark: '#111111',
+              surface: '#1A1A1A',
+              surfaceLight: '#242424',
+              muted: '#D1D1D1',
+              subtle: '#C8C8C8',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Global base & overflow protection (overflow-x: clip keeps position: sticky working) */
+    html, body {
+      background-color: #111111;
+      color: #FFFFFF;
+      font-family: 'Inter', sans-serif;
+      overflow-x: clip;
+    }
+
+    /* High-contrast focus visible state for keyboard navigation */
+    :focus-visible {
+      outline: 2px solid #FF5A1F;
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    /* Hero editorial orange-to-black gradient */
+    .hero-bg {
+      background:
+        radial-gradient(circle at 38% 35%, rgba(255, 90, 31, 0.94) 0%, rgba(224, 67, 16, 0.86) 38%, rgba(17, 17, 17, 0.96) 88%),
+        linear-gradient(180deg, #E04310 0%, #7A1E08 54%, #111111 100%);
+    }
+
+    /* GPU-accelerated inner wrapper for sticky scroll-cover parallax */
+    #hero-inner {
+      will-change: transform, opacity;
+      transform-origin: center top;
+    }
+
+    /* Dark dimming overlay driven by scroll progress */
+    #hero-dim {
+      pointer-events: none;
+      opacity: 0;
+      will-change: opacity;
+    }
+
+    /* Liquid Glass Pill Toolbar */
+    .glass-toolbar {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0.05) 50%, rgba(17, 17, 17, 0.35) 100%);
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.45),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.12),
+        0 14px 36px rgba(0, 0, 0, 0.45);
+      transition: background 0.3s ease, border-color 0.3s ease;
+    }
+
+    .glass-toolbar.is-scrolled {
+      background: linear-gradient(135deg, rgba(28, 28, 28, 0.82) 0%, rgba(17, 17, 17, 0.78) 100%);
+      border-color: rgba(255, 255, 255, 0.18);
+    }
+
+    .copy-scrim {
+      background: linear-gradient(145deg, rgba(17, 17, 17, 0.62) 0%, rgba(17, 17, 17, 0.42) 100%);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    /* YouTube facade play button hover scale */
+    .yt-facade:hover .yt-play-btn {
+      transform: scale(1.08);
+      background-color: #E04310;
+    }
+
+    /* 3D Flip Card for Hero Portrait */
+    .hero-flip-perspective {
+      perspective: 1200px;
+    }
+    .hero-flip-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .hero-flip-inner.is-flipped {
+      transform: rotateY(180deg);
+    }
+    .hero-flip-face {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .hero-flip-back {
+      transform: rotateY(180deg);
+    }
+
+    /* Framer-style spring keyframes & micro-interactions */
+    @keyframes heroSpringIn {
+      from {
+        opacity: 0;
+        transform: translateY(22px) scale(0.97);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes modalSpringIn {
+      from {
+        opacity: 0;
+        transform: scale(0.94) translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    .hero-stagger {
+      opacity: 0;
+      animation: heroSpringIn 0.72s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      animation-delay: var(--stagger-delay, 0ms);
+    }
+
+    #collection-modal.flex > div,
+    #lightbox-modal.flex > div,
+    #contact-modal.flex > div {
+      animation: modalSpringIn 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .spring-card {
+      transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .spring-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 40px -15px rgba(255, 90, 31, 0.16);
+    }
+
+    .spring-btn {
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease, border-color 0.2s ease;
+    }
+    .spring-btn:hover {
+      transform: translateY(-1px) scale(1.02);
+    }
+    .spring-btn:active {
+      transform: scale(0.97);
+    }
+
+    /* Smooth scroll-reveal animations */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(24px) scale(0.985);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    /* Smooth lightbox image transition */
+    #lightbox-img {
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+    #lightbox-img.is-switching {
+      opacity: 0;
+      transform: scale(0.97);
+    }
+
+    /* Reduced motion support */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-on-scroll, .hero-stagger { opacity: 1 !important; transform: none !important; animation: none !important; }
+      .spring-card:hover, .spring-btn:hover, .spring-btn:active { transform: none !important; }
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-brand-dark text-white antialiased selection:bg-brand-orange selection:text-white">
+
+  <!-- HEADER & NAVIGATION (LIQUID GLASS PILL) -->
+  <header class="fixed top-3 sm:top-4 left-0 right-0 z-40 px-3 sm:px-6 pointer-events-none" id="site-header">
+    <div id="glass-pill" class="max-w-6xl mx-auto glass-toolbar rounded-full px-4 sm:px-6 h-16 flex items-center justify-between gap-4 pointer-events-auto">
+      <!-- Brand Name -->
+      <a href="#beranda" class="text-lg sm:text-xl font-bold tracking-tight text-white flex items-center gap-2 min-h-[44px] cursor-pointer">
+        <span class="w-2.5 h-2.5 rounded-full bg-brand-orange inline-block" aria-hidden="true"></span>
+        <span>Mi Creative</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-7">
+        <a href="#beranda" class="text-sm font-medium text-white hover:text-brand-orange transition-colors min-h-[44px] flex items-center cursor-pointer">Beranda</a>
+        <a href="#software" class="text-sm font-medium text-white hover:text-brand-orange transition-colors min-h-[44px] flex items-center cursor-pointer">Tools</a>
+        <a href="#tentang" class="text-sm font-medium text-white hover:text-brand-orange transition-colors min-h-[44px] flex items-center cursor-pointer">Tentang</a>
+        <a href="#portofolio-desain" class="text-sm font-medium text-white hover:text-brand-orange transition-colors min-h-[44px] flex items-center cursor-pointer">Desain</a>
+        <a href="#karya" class="text-sm font-medium text-white hover:text-brand-orange transition-colors min-h-[44px] flex items-center cursor-pointer">Video</a>
+      </nav>
+
+      <!-- Desktop CTA & Mobile Menu Toggle -->
+      <div class="flex items-center gap-3">
+        <button type="button" onclick="openContactModal()" class="inline-flex items-center gap-2.5 bg-white text-brand-dark font-semibold text-sm pl-4 pr-1.5 py-1.5 min-h-[44px] rounded-full hover:bg-neutral-100 transition-colors cursor-pointer">
+          <span>Mulai Proyek</span>
+          <span class="w-8 h-8 rounded-full bg-brand-orange text-white flex items-center justify-center" aria-hidden="true">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+            </svg>
+          </span>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Buka menu navigasi" class="md:hidden w-11 h-11 rounded-full bg-black/55 border border-white/25 text-white flex items-center justify-center cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <nav id="mobile-nav" aria-label="Navigasi mobile" class="hidden md:hidden max-w-6xl mx-auto mt-2 glass-toolbar rounded-2xl px-4 py-3 pointer-events-auto">
+      <div class="flex flex-col gap-2">
+        <a href="#beranda" class="mobile-link px-3 min-h-[44px] flex items-center text-base font-medium text-white hover:text-brand-orange rounded-lg cursor-pointer">Beranda</a>
+        <a href="#software" class="mobile-link px-3 min-h-[44px] flex items-center text-base font-medium text-white hover:text-brand-orange rounded-lg cursor-pointer">Tools</a>
+        <a href="#tentang" class="mobile-link px-3 min-h-[44px] flex items-center text-base font-medium text-white hover:text-brand-orange rounded-lg cursor-pointer">Tentang</a>
+        <a href="#portofolio-desain" class="mobile-link px-3 min-h-[44px] flex items-center text-base font-medium text-white hover:text-brand-orange rounded-lg cursor-pointer">Desain</a>
+        <a href="#karya" class="mobile-link px-3 min-h-[44px] flex items-center text-base font-medium text-white hover:text-brand-orange rounded-lg cursor-pointer">Video</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION (#beranda) - STICKY FOR SCROLL-COVER STACKING -->
+    <section id="beranda" class="hero-bg sticky top-0 z-0 min-h-screen flex items-center pt-28 pb-12 sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20 overflow-x-clip">
+      <!-- Scroll-driven dark overlay -->
+      <div id="hero-dim" class="absolute inset-0 bg-black z-30" aria-hidden="true"></div>
+
+      <div id="hero-inner" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 relative z-10 w-full">
+        <!-- Asymmetric Editorial Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+
+          <!-- Left: Greeting + Main Headline + Direct CTAs -->
+          <div class="lg:col-span-5 relative z-20">
+            <p class="hero-stagger text-sm sm:text-base font-semibold text-white tracking-wide mb-3 inline-block px-3.5 py-1.5 rounded-full bg-black/35 border border-white/15" style="--stagger-delay: 40ms;">
+              Halo, saya Mihad
+            </p>
+            <h1 class="hero-stagger text-3xl sm:text-5xl lg:text-[3.25rem] font-extrabold tracking-tight leading-[1.1] text-white" style="--stagger-delay: 120ms;">
+              Desain Rapi dan Video Siap Tayang untuk Brand-mu
+            </h1>
+            <div class="hero-stagger flex flex-wrap items-center gap-3 mt-6" style="--stagger-delay: 200ms;">
+              <a href="https://wa.me/6281399446477?text=Halo%20Mihad%2C%20saya%20tertarik%20dengan%20jasa%20desain%2Fvideo%20editing%20Mi%20Creative." target="_blank" rel="noopener noreferrer" class="spring-btn inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-orangeDeep text-white font-semibold text-sm px-5 py-2.5 min-h-[44px] rounded-full shadow-lg cursor-pointer">
+                <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.17c-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.22 1.35.19 1.86.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+                </svg>
+                <span>Chat WhatsApp</span>
+              </a>
+              <a href="#portofolio-desain" class="spring-btn inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm px-5 py-2.5 min-h-[44px] rounded-full cursor-pointer">
+                <span>Lihat Karya</span>
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Center: Hero Portrait 3D Flip Card (2 Photos) -->
+          <div class="hero-stagger lg:col-span-4 flex justify-center relative z-10" style="--stagger-delay: 240ms;">
+            <button type="button" id="hero-flip-btn" onclick="toggleHeroFlip()" aria-label="Klik untuk membalik foto profil Mihad" class="hero-flip-perspective w-full max-w-[290px] sm:max-w-[330px] aspect-[4/5] relative block cursor-pointer rounded-3xl group">
+              <div id="hero-flip-inner" class="hero-flip-inner rounded-3xl">
+                <!-- Front Face (Formal) -->
+                <div class="hero-flip-face rounded-3xl overflow-hidden bg-black/30 border border-white/15 shadow-2xl">
+                  <img src="assets/img/hero/mihad-formal.webp" alt="Ahmad Mihad Fadhli Robby - Pose Formal" width="900" height="1125" decoding="async" class="w-full h-full object-cover object-top">
+                </div>
+                <!-- Back Face (Brand Hoodie - Revealed on open) -->
+                <div class="hero-flip-face hero-flip-back rounded-3xl overflow-hidden bg-black/30 border border-white/15 shadow-2xl">
+                  <img src="assets/img/hero/mihad-hero.webp" alt="Ahmad Mihad Fadhli Robby - Desainer Grafis &amp; Video Editor" width="900" height="1125" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-top">
+                </div>
+              </div>
+              <span class="absolute bottom-3 right-3 z-20 px-3 py-1 rounded-full bg-black/65 border border-white/20 text-[11px] font-semibold text-white opacity-90 group-hover:bg-brand-orange group-hover:border-brand-orange transition-colors">
+                Flip Foto
+              </span>
+            </button>
+          </div>
+
+          <!-- Right: Editorial Typography Sub-copy -->
+          <div class="hero-stagger lg:col-span-3 relative z-20" style="--stagger-delay: 320ms;">
+            <div class="copy-scrim rounded-2xl p-5 sm:p-6 border border-white/20 shadow-xl">
+              <p class="text-[11px] font-bold uppercase tracking-[0.2em] text-brand-orange mb-2 flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand-orange inline-block" aria-hidden="true"></span>
+                Fokus Kreatif
+              </p>
+              <p class="text-xl sm:text-2xl font-extrabold tracking-tight leading-tight text-white">
+                Visual Rapi.<br>
+                <span class="text-brand-orange">Siap Tayang.</span>
+              </p>
+              <div class="w-8 h-0.5 bg-brand-orange/70 my-3" aria-hidden="true"></div>
+              <p class="text-xs sm:text-sm font-normal leading-relaxed text-neutral-200">
+                Membantu brand, edukasi, properti, travel umroh, dan MUA membangun visual media sosial yang konsisten serta video talking-head dan reels yang menarik.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Services Under Hero -->
+        <div class="hero-stagger mt-14 pt-8 border-t border-white/20 grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8" style="--stagger-delay: 400ms;">
+          <div>
+            <span class="text-xs font-bold tracking-wider text-brand-orange block mb-1">#01</span>
+            <p class="text-sm sm:text-base font-semibold text-white">Talking-Head Editing</p>
+          </div>
+          <div>
+            <span class="text-xs font-bold tracking-wider text-brand-orange block mb-1">#02</span>
+            <p class="text-sm sm:text-base font-semibold text-white">Social Media Design</p>
+          </div>
+          <div>
+            <span class="text-xs font-bold tracking-wider text-brand-orange block mb-1">#03</span>
+            <p class="text-sm sm:text-base font-semibold text-white">Poster &amp; Banner Event</p>
+          </div>
+          <div>
+            <span class="text-xs font-bold tracking-wider text-brand-orange block mb-1">#04</span>
+            <p class="text-sm sm:text-base font-semibold text-white">Vertical Reels</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDING COVER LAYER: Slides UP over the sticky hero on scroll -->
+    <div class="relative z-10 bg-[#111111] rounded-t-[2.5rem] md:rounded-t-[3.5rem] shadow-[0_-30px_80px_rgba(0,0,0,0.9)] border-t border-white/10 overflow-x-clip">
+
+    <!-- SOFTWARE YANG DIKUASAI (LOGO STRIP) -->
+    <section id="software" aria-label="Software yang dikuasai" class="bg-[#161616] border-b border-white/10 py-10 sm:py-12 rounded-t-[2.5rem] md:rounded-t-[3.5rem]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="max-w-sm">
+            <p class="text-xs font-bold uppercase tracking-wider text-brand-orange mb-1">
+              Alur Kerja &amp; Tools
+            </p>
+            <h2 class="text-lg sm:text-xl font-bold text-white">
+              Software yang Dikuasai
+            </h2>
+            <p class="text-xs sm:text-sm text-brand-subtle mt-1 leading-relaxed">
+              Menggunakan CapCut, Canva, Affinity, dan OBS Studio untuk produksi desain sosial media, editing video, rekaman layar, serta operasional live streaming dasar.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-3 sm:gap-5">
+            <!-- 1. CapCut -->
+            <div class="spring-card group flex items-center gap-3 px-4 py-3 rounded-2xl bg-brand-dark border border-white/10 hover:border-brand-orange/60" aria-label="CapCut - Video Editing">
+              <div class="w-9 h-9 rounded-xl bg-white/5 group-hover:bg-brand-orange/15 flex items-center justify-center p-1.5 transition-colors shrink-0">
+                <img src="assets/img/logos/capcut.svg" alt="Logo CapCut" loading="lazy" decoding="async" width="36" height="36" class="w-full h-full object-contain">
+              </div>
+              <span class="text-sm sm:text-base font-semibold text-white tracking-tight">CapCut</span>
+            </div>
+
+            <!-- 2. Canva -->
+            <div class="spring-card group flex items-center gap-3 px-4 py-3 rounded-2xl bg-brand-dark border border-white/10 hover:border-brand-orange/60" aria-label="Canva - Social Media Design">
+              <div class="w-9 h-9 rounded-xl bg-white/5 group-hover:bg-brand-orange/15 flex items-center justify-center p-1.5 transition-colors shrink-0">
+                <img src="assets/img/logos/canva.svg" alt="Logo Canva" loading="lazy" decoding="async" width="36" height="36" class="w-full h-full object-contain">
+              </div>
+              <span class="text-sm sm:text-base font-semibold text-white tracking-tight">Canva</span>
+            </div>
+
+            <!-- 3. Affinity -->
+            <div class="spring-card group flex items-center gap-3 px-4 py-3 rounded-2xl bg-brand-dark border border-white/10 hover:border-brand-orange/60" aria-label="Affinity - Graphic Design">
+              <div class="w-9 h-9 rounded-xl bg-white/5 group-hover:bg-brand-orange/15 flex items-center justify-center p-1.5 transition-colors shrink-0">
+                <img src="assets/img/logos/affinity.svg" alt="Logo Affinity" loading="lazy" decoding="async" width="36" height="36" class="w-full h-full object-contain">
+              </div>
+              <span class="text-sm sm:text-base font-semibold text-white tracking-tight">Affinity</span>
+            </div>
+
+            <!-- 4. OBS Studio -->
+            <div class="spring-card group flex items-center gap-3 px-4 py-3 rounded-2xl bg-brand-dark border border-white/10 hover:border-brand-orange/60" aria-label="OBS Studio - Recording &amp; Live Streaming Dasar">
+              <div class="w-9 h-9 rounded-xl bg-white/5 group-hover:bg-brand-orange/15 flex items-center justify-center p-1.5 transition-colors shrink-0">
+                <img src="assets/img/logos/obs-studio.svg" alt="Logo OBS Studio" loading="lazy" decoding="async" width="36" height="36" class="w-full h-full object-contain">
+              </div>
+              <span class="text-sm sm:text-base font-semibold text-white tracking-tight">OBS Studio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION TENTANG SAYA -->
+    <section id="tentang" aria-label="Tentang Saya" class="py-16 sm:py-24 bg-brand-dark border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <div class="lg:col-span-5">
+            <p class="text-sm font-bold uppercase tracking-wider text-brand-orange mb-2">
+              Tentang Saya
+            </p>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+              Mengenal Mi Creative Lebih Dekat
+            </h2>
+          </div>
+          <div class="lg:col-span-7 space-y-6">
+            <p class="text-sm sm:text-base text-brand-muted leading-relaxed">
+              Saya Ahmad Mihad Fadhli Robby, mahasiswa yang berkarya sebagai freelance video editor dan desainer sosial media di Malang. Saya membantu berbagai kebutuhan visual mulai dari edukasi, properti, travel umroh, hingga MUA dengan hasil yang rapi dan mudah direvisi.
+            </p>
+            <ul class="space-y-3">
+              <li class="flex items-start gap-3 text-sm sm:text-base text-white">
+                <span class="w-2 h-2 rounded-full bg-brand-orange mt-2 shrink-0" aria-hidden="true"></span>
+                <span><strong class="font-semibold">Pengalaman Organisasi &amp; Kampus:</strong> Terbiasa mengelola media organisasi serta dokumentasi acara kampus secara terstruktur.</span>
+              </li>
+              <li class="flex items-start gap-3 text-sm sm:text-base text-white">
+                <span class="w-2 h-2 rounded-full bg-brand-orange mt-2 shrink-0" aria-hidden="true"></span>
+                <span><strong class="font-semibold">Fokus Klien &amp; Konten:</strong> Berpengalaman menangani konten visual untuk sektor edukasi, properti, travel umroh, dan MUA.</span>
+              </li>
+              <li class="flex items-start gap-3 text-sm sm:text-base text-white">
+                <span class="w-2 h-2 rounded-full bg-brand-orange mt-2 shrink-0" aria-hidden="true"></span>
+                <span><strong class="font-semibold">Alur Kerja Harian:</strong> Memproduksi desain dan video menggunakan CapCut, Canva, Affinity, dan OBS Studio.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION PORTOFOLIO DESAIN GRAFIS (DIKELOMPOKKAN PER PROJECT) -->
+    <section id="portofolio-desain" aria-label="Portofolio desain grafis sosial media" class="py-16 sm:py-24 bg-brand-surface/40 border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <p class="text-sm font-bold uppercase tracking-wider text-brand-orange mb-2">
+              Portofolio Desain
+            </p>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+              Galeri Desain Grafis Sosial Media
+            </h2>
+            <p class="text-sm sm:text-base text-brand-muted mt-3 max-w-2xl">
+              Dikelompokkan berdasarkan proyek. Klik salah satu kartu untuk melihat seluruh karya di dalamnya.
+            </p>
+          </div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-brand-subtle bg-brand-dark border border-white/10 rounded-full px-4 py-2 self-start md:self-auto">
+            6 Proyek &bull; 55 Karya
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <article class="spring-card bg-brand-dark border border-white/10 hover:border-brand-orange/60 rounded-2xl overflow-hidden group flex flex-col">
+            <button type="button" onclick="openCollection('AKSARA KARYA')" class="relative w-full aspect-[4/5] bg-brand-surface overflow-hidden cursor-pointer text-left block">
+              <img src="assets/img/design/design-04.webp" alt="Sampul Portofolio AKSARA KARYA" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand-orange text-white text-xs font-bold tracking-wide">
+                9 Karya
+              </span>
+              <span class="absolute bottom-3 right-3 px-3.5 py-1.5 rounded-full bg-black/80 border border-white/20 text-xs font-semibold text-white group-hover:bg-brand-orange group-hover:border-brand-orange transition-colors">
+                Lihat Semua &rarr;
+              </span>
+            </button>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-orange mb-1">Koleksi Proyek</p>
+                <h3 class="text-xl font-bold text-white">AKSARA KARYA</h3>
+                <p class="text-sm text-brand-muted mt-2 leading-relaxed">Feed edukasi, konten amalan, dan pamflet media sosial.</p>
+              </div>
+              <p class="text-xs text-brand-subtle mt-4 pt-3 border-t border-white/10">Tools: Canva &amp; Affinity</p>
+            </div>
+          </article>
+          <article class="spring-card bg-brand-dark border border-white/10 hover:border-brand-orange/60 rounded-2xl overflow-hidden group flex flex-col">
+            <button type="button" onclick="openCollection('AL MUHASIBI')" class="relative w-full aspect-[4/5] bg-brand-surface overflow-hidden cursor-pointer text-left block">
+              <img src="assets/img/design/design-10.webp" alt="Sampul Portofolio AL MUHASIBI" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand-orange text-white text-xs font-bold tracking-wide">
+                3 Karya
+              </span>
+              <span class="absolute bottom-3 right-3 px-3.5 py-1.5 rounded-full bg-black/80 border border-white/20 text-xs font-semibold text-white group-hover:bg-brand-orange group-hover:border-brand-orange transition-colors">
+                Lihat Semua &rarr;
+              </span>
+            </button>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-orange mb-1">Koleksi Proyek</p>
+                <h3 class="text-xl font-bold text-white">AL MUHASIBI</h3>
+                <p class="text-sm text-brand-muted mt-2 leading-relaxed">Desain konten sosial media dan materi publikasi Al Muhasibi.</p>
+              </div>
+              <p class="text-xs text-brand-subtle mt-4 pt-3 border-t border-white/10">Tools: Canva &amp; Affinity</p>
+            </div>
+          </article>
+          <article class="spring-card bg-brand-dark border border-white/10 hover:border-brand-orange/60 rounded-2xl overflow-hidden group flex flex-col">
+            <button type="button" onclick="openCollection('FIA 2026')" class="relative w-full aspect-[4/5] bg-brand-surface overflow-hidden cursor-pointer text-left block">
+              <img src="assets/img/design/design-32.webp" alt="Sampul Portofolio FIA 2026" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand-orange text-white text-xs font-bold tracking-wide">
+                23 Karya
+              </span>
+              <span class="absolute bottom-3 right-3 px-3.5 py-1.5 rounded-full bg-black/80 border border-white/20 text-xs font-semibold text-white group-hover:bg-brand-orange group-hover:border-brand-orange transition-colors">
+                Lihat Semua &rarr;
+              </span>
+            </button>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-orange mb-1">Koleksi Proyek</p>
+                <h3 class="text-xl font-bold text-white">FIA 2026</h3>
+                <p class="text-sm text-brand-muted mt-2 leading-relaxed">Poster, feed lomba MFQ, banner, sertifikat, dan aset event FIA 2026.</p>
+              </div>
+              <p class="text-xs text-brand-subtle mt-4 pt-3 border-t border-white/10">Tools: Affinity &amp; Canva</p>
+            </div>
+          </article>
+          <article class="spring-card bg-brand-dark border border-white/10 hover:border-brand-orange/60 rounded-2xl overflow-hidden group flex flex-col">
+            <button type="button" onclick="openCollection('NAKSIR')" class="relative w-full aspect-[4/5] bg-brand-surface overflow-hidden cursor-pointer text-left block">
+              <img src="assets/img/design/design-36.webp" alt="Sampul Portofolio NAKSIR" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover object-left group-hover:scale-105 transition-transform duration-300">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand-orange text-white text-xs font-bold tracking-wide">
+                3 Karya
+              </span>
+              <span class="absolute bottom-3 right-3 px-3.5 py-1.5 rounded-full bg-black/80 border border-white/20 text-xs font-semibold text-white group-hover:bg-brand-orange group-hover:border-brand-orange transition-colors">
+                Lihat Semua &rarr;
+              </span>
+            </button>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-orange mb-1">Koleksi Proyek</p>
+                <h3 class="text-xl font-bold text-white">NAKSIR</h3>
+                <p class="text-sm text-brand-muted mt-2 leading-relaxed">Desain feed dan materi visual kampanye Naksir.</p>
+              </div>
+              <p class="text-xs text-brand-subtle mt-4 pt-3 border-t border-white/10">Tools: Canva &amp; Affinity</p>
+            </div>
+          </article>
+          <article class="spring-card bg-brand-dark border border-white/10 hover:border-brand-orange/60 rounded-2xl overflow-hidden group flex flex-col">
+            <button type="button" onclick="openCollection('SYAUQY')" class="relative w-full aspect-[4/5] bg-brand-surface overflow-hidden cursor-pointer text-left block">
+              <img src="assets/img/design/design-43.webp" alt="Sampul Portofolio SYAUQY" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand-orange text-white text-xs font-bold tracking-wide">
+                5 Karya
+              </span>
+              <span class="absolute bottom-3 right-3 px-3.5 py-1.5 rounded-full bg-black/80 border border-white/20 text-xs font-semibold text-white group-hover:bg-brand-orange group-hover:border-brand-orange transition-colors">
+                Lihat Semua &rarr;
+              </span>
+            </button>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-orange mb-1">Koleksi Proyek</p>
+                <h3 class="text-xl font-bold text-white">SYAUQY</h3>
+                <p class="text-sm text-brand-muted mt-2 leading-relaxed">Baliho, banner haflah, live report, dan ucapan Syauqy.</p>
+              </div>
+              <p class="text-xs text-brand-subtle mt-4 pt-3 border-t border-white/10">Tools: Affinity &amp; Canva</p>
+            </div>
+          </article>
+          <article class="spring-card bg-brand-dark border border-white/10 hover:border-brand-orange/60 rounded-2xl overflow-hidden group flex flex-col">
+            <button type="button" onclick="openCollection('SATYAVERA')" class="relative w-full aspect-[4/5] bg-brand-surface overflow-hidden cursor-pointer text-left block">
+              <img src="assets/img/design/design-44.webp" alt="Sampul Portofolio SATYAVERA" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-brand-orange text-white text-xs font-bold tracking-wide">
+                12 Karya
+              </span>
+              <span class="absolute bottom-3 right-3 px-3.5 py-1.5 rounded-full bg-black/80 border border-white/20 text-xs font-semibold text-white group-hover:bg-brand-orange group-hover:border-brand-orange transition-colors">
+                Lihat Semua &rarr;
+              </span>
+            </button>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-brand-orange mb-1">Koleksi Proyek</p>
+                <h3 class="text-xl font-bold text-white">SATYAVERA</h3>
+                <p class="text-sm text-brand-muted mt-2 leading-relaxed">Desain feed, pamflet pengukuhan, dan konten visual Satyavera.</p>
+              </div>
+              <p class="text-xs text-brand-subtle mt-4 pt-3 border-t border-white/10">Tools: Canva &amp; Affinity</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO PORTFOLIO SECTION (#karya) -->
+    <section id="karya" aria-label="Portofolio editing video YouTube" class="py-16 sm:py-24 bg-brand-dark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <p class="text-sm font-bold uppercase tracking-wider text-brand-orange mb-2">
+              Portofolio Video
+            </p>
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+              Karya Editing Video &amp; Reels
+            </h2>
+            <p class="text-sm sm:text-base text-brand-muted mt-3 max-w-2xl">
+              Dikerjakan dengan CapCut dan OBS Studio. Klik tombol putar untuk memutar video atau buka langsung di YouTube.
+            </p>
+          </div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-brand-subtle bg-brand-surface border border-white/10 rounded-full px-4 py-2 self-start md:self-auto">
+            10 Video Pilihan
+          </p>
+        </div>
+
+        <!-- FEATURED LANDSCAPE VIDEO (16:9) -->
+        <article class="bg-brand-surface border border-white/10 rounded-3xl overflow-hidden mb-12">
+          <div class="yt-facade relative w-full aspect-video bg-neutral-900 cursor-pointer group overflow-hidden" data-video-id="DDEr5rEBIKg" data-video-key="featured" role="button" tabindex="0" aria-label="Putar Video Landscape">
+            <img src="https://i.ytimg.com/vi/DDEr5rEBIKg/hqdefault.jpg" onerror="this.style.opacity='0'" alt="Thumbnail Video Landscape" width="480" height="360" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/20 flex items-center justify-center">
+              <span class="yt-play-btn w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-2xl transition-all duration-300" aria-hidden="true">
+                <svg class="w-7 h-7 sm:w-8 sm:h-8 ml-1" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </span>
+            </div>
+            <span class="absolute top-4 left-4 px-3.5 py-1.5 rounded-full bg-brand-orange text-white text-xs font-bold uppercase tracking-wider">
+              Featured &bull; 16:9
+            </span>
+          </div>
+          <div class="p-5 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-brand-orange mb-1">Video Utama</p>
+              <h3 data-video-title-target="featured" class="text-xl sm:text-2xl font-bold text-white">Talking-Head Landscape - Profil Pendidikan &amp; Karier</h3>
+            </div>
+            <a href="https://youtu.be/DDEr5rEBIKg" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-brand-orange transition-colors min-h-[44px] self-start sm:self-auto">
+              <span>Buka di YouTube</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5h5v5m0-5L10 14M5 9v10h10"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- YOUTUBE SHORTS GRID (9 VERTICAL 9:16 VIDEOS - 3x3 ON DESKTOP) -->
+        <div class="mb-6 flex items-center justify-between gap-4">
+          <h3 class="text-xl sm:text-2xl font-bold text-white">YouTube Shorts (9:16)</h3>
+          <span class="text-xs font-semibold text-brand-subtle">01 - 09</span>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-4 sm:gap-6">
+
+          <!-- Short #01 -->
+          <article class="spring-card bg-brand-surface border border-white/10 hover:border-brand-orange/50 rounded-2xl overflow-hidden flex flex-col">
+            <div class="yt-facade relative w-full aspect-[9/16] bg-neutral-900 cursor-pointer group overflow-hidden" data-video-id="HcZygoKmlgY" data-video-key="short01" role="button" tabindex="0" aria-label="Putar Judul Video 01">
+              <img src="https://i.ytimg.com/vi/HcZygoKmlgY/hqdefault.jpg" onerror="this.style.opacity='0'" alt="Thumbnail Judul Video 01" width="480" height="360" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                <span class="yt-play-btn w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-lg transition-all duration-300" aria-hidden="true">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 border border-white/15 text-xs font-bold text-white">#01</span>
+            </div>
+            <div class="p-3 sm:p-4 flex items-center justify-between gap-2">
+              <span data-video-title-target="short01" class="text-xs sm:text-sm font-semibold text-white truncate">Judul Video 01</span>
+              <a href="https://youtube.com/shorts/HcZygoKmlgY" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-orange hover:underline min-h-[44px] flex items-center shrink-0">YouTube</a>
+            </div>
+          </article>
+
+          <!-- Short #02 -->
+          <article class="spring-card bg-brand-surface border border-white/10 hover:border-brand-orange/50 rounded-2xl overflow-hidden flex flex-col">
+            <div class="yt-facade relative w-full aspect-[9/16] bg-neutral-900 cursor-pointer group overflow-hidden" data-video-id="-G8PUxLGqsE" data-video-key="short02" role="button" tabindex="0" aria-label="Putar Judul Video 02">
+              <img src="https://i.ytimg.com/vi/-G8PUxLGqsE/hqdefault.jpg" onerror="this.style.opacity='0'" alt="Thumbnail Judul Video 02" width="480" height="360" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                <span class="yt-play-btn w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-lg transition-all duration-300" aria-hidden="true">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 border border-white/15 text-xs font-bold text-white">#02</span>
+            </div>
+            <div class="p-3 sm:p-4 flex items-center justify-between gap-2">
+              <span data-video-title-target="short02" class="text-xs sm:text-sm font-semibold text-white truncate">Judul Video 02</span>
+              <a href="https://youtube.com/shorts/-G8PUxLGqsE" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-orange hover:underline min-h-[44px] flex items-center shrink-0">YouTube</a>
+            </div>
+          </article>
+
+          <!-- Short #03 -->
+          <article class="spring-card bg-brand-surface border border-white/10 hover:border-brand-orange/50 rounded-2xl overflow-hidden flex flex-col">
+            <div class="yt-facade relative w-full aspect-[9/16] bg-neutral-900 cursor-pointer group overflow-hidden" data-video-id="X_woZ-zZqO8" data-video-key="short03" role="button" tabindex="0" aria-label="Putar Judul Video 03">
+              <img src="https://i.ytimg.com/vi/X_woZ-zZqO8/hqdefault.jpg" onerror="this.style.opacity='0'" alt="Thumbnail Judul Video 03" width="480" height="360" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                <span class="yt-play-btn w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-lg transition-all duration-300" aria-hidden="true">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 border border-white/15 text-xs font-bold text-white">#03</span>
+            </div>
+            <div class="p-3 sm:p-4 flex items-center justify-between gap-2">
+              <span data-video-title-target="short03" class="text-xs sm:text-sm font-semibold text-white truncate">Judul Video 03</span>
+              <a href="https://youtube.com/shorts/X_woZ-zZqO8" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-orange hover:underline min-h-[44px] flex items-center shrink-0">YouTube</a>
+            </div>
+          </article>
+
+          <!-- Short #04 -->
+          <article class="spring-card bg-brand-surface border border-white/10 hover:border-brand-orange/50 rounded-2xl overflow-hidden flex flex-col">
+            <div class="yt-facade relative w-full aspect-[9/16] bg-neutral-900 cursor-pointer group overflow-hidden" data-video-id="JxymANithr4" data-video-key="short04" role="button" tabindex="0" aria-label="Putar Judul Video 04">
+              <img src="https://i.ytimg.com/vi/JxymANithr4/hqdefault.jpg" onerror="this.style.opacity='0'" alt="Thumbnail Judul Video 04" width="480" height="360" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                <span class="yt-play-btn w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-lg transition-all duration-300" aria-hidden="true">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 border border-white/15 text-xs font-bold text-white">#04</span>
+            </div>
+            <div class="p-3 sm:p-4 flex items-center justify-between gap-2">
+              <span data-video-title-target="short04" class="text-xs sm:text-sm font-semibold text-white truncate">Judul Video 04</span>
+              <a href="https://youtube.com/shorts/JxymANithr4" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-orange hover:underline min-h-[44px] flex items-center shrink-0">YouTube</a>
+            </div>
+          </article>
+
+          <!-- Short #05 -->
+          <article class="spring-card bg-brand-surface border border-white/10 hover:border-brand-orange/50 rounded-2xl overflow-hidden flex flex-col">
+            <div class="yt-facade relative w-full aspect-[9/16] bg-neutral-900 cursor-pointer group overflow-hidden" data-video-id="MIEW9sOEJzI" data-video-key="short05" role="button" tabindex="0" aria-label="Putar Judul Video 05">
+              <img src="https://i.ytimg.com/vi/MIEW9sOEJzI/hqdefault.jpg" onerror="this.style.opacity='0'" alt="Thumbnail Judul Video 05" width="480" height="360" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                <span class="yt-play-btn w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-lg transition-all duration-300" aria-hidden="true">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 border border-white/15 text-xs font-bold text-white">#05</span>
+            </div>
+            <div class="p-3 sm:p-4 flex items-center justify-between gap-2">
+              <span data-video-title-target="short05" class="text-xs sm:text-sm font-semibold text-white truncate">Judul Video 05</span>
+              <a href="https://youtube.com/shorts/MIEW9sOEJzI" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-orange hover:underline min-h-[44px] flex items-center shrink-0">YouTube</a>
+            </div>
+          </article>
+
+          <!-- Short #06 -->
+          <article class="spring-card bg-brand-surface border border-white/10 hover:border-brand-orange/50 rounded-2xl overflow-hidden flex flex-col">
+            <div class="yt-facade relative w-full aspect-[9/16] bg-neutral-900 cursor-pointer group overflow-hidden" data-video-id="AYxzEEnFG4E" data-video-key="short06" role="button" tabindex="0" aria-label="Putar Judul Video 06">
+              <img src="https://i.ytimg.com/vi/AYxzEEnFG4E/hqdefault.jpg" onerror="this.style.opacity='0'" alt="Thumbnail Judul Video 06" width="480" height="360" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                <span class="yt-play-btn w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-lg transition-all duration-300" aria-hidden="true">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 border border-white/15 text-xs font-bold text-white">#06</span>
+            </div>
+            <div class="p-3 sm:p-4 flex items-center justify-between gap-2">
+              <span data-video-title-target="short06" class="text-xs sm:text-sm font-semibold text-white truncate">Judul Video 06</span>
+              <a href="https://youtube.com/shorts/AYxzEEnFG4E" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-orange hover:underline min-h-[44px] flex items-center shrink-0">YouTube</a>
+            </div>
+          </article>
+
+          <!-- Short #07 -->
+          <article class="spring-card bg-brand-surface border border-white/10 hover:border-brand-orange/50 rounded-2xl overflow-hidden flex flex-col">
+            <div class="yt-facade relative w-full aspect-[9/16] bg-neutral-900 cursor-pointer group overflow-hidden" data-video-id="M0JhdbpQz9A" data-video-key="short07" role="button" tabindex="0" aria-label="Putar Judul Video 07">
+              <img src="https://i.ytimg.com/vi/M0JhdbpQz9A/hqdefault.jpg" onerror="this.style.opacity='0'" alt="Thumbnail Judul Video 07" width="480" height="360" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                <span class="yt-play-btn w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-lg transition-all duration-300" aria-hidden="true">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 border border-white/15 text-xs font-bold text-white">#07</span>
+            </div>
+            <div class="p-3 sm:p-4 flex items-center justify-between gap-2">
+              <span data-video-title-target="short07" class="text-xs sm:text-sm font-semibold text-white truncate">Judul Video 07</span>
+              <a href="https://youtube.com/shorts/M0JhdbpQz9A" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-orange hover:underline min-h-[44px] flex items-center shrink-0">YouTube</a>
+            </div>
+          </article>
+
+          <!-- Short #08 -->
+          <article class="spring-card bg-brand-surface border border-white/10 hover:border-brand-orange/50 rounded-2xl overflow-hidden flex flex-col">
+            <div class="yt-facade relative w-full aspect-[9/16] bg-neutral-900 cursor-pointer group overflow-hidden" data-video-id="BGsyRDN_G3k" data-video-key="short08" role="button" tabindex="0" aria-label="Putar Judul Video 08">
+              <img src="https://i.ytimg.com/vi/BGsyRDN_G3k/hqdefault.jpg" onerror="this.style.opacity='0'" alt="Thumbnail Judul Video 08" width="480" height="360" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                <span class="yt-play-btn w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-lg transition-all duration-300" aria-hidden="true">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 border border-white/15 text-xs font-bold text-white">#08</span>
+            </div>
+            <div class="p-3 sm:p-4 flex items-center justify-between gap-2">
+              <span data-video-title-target="short08" class="text-xs sm:text-sm font-semibold text-white truncate">Judul Video 08</span>
+              <a href="https://youtube.com/shorts/BGsyRDN_G3k" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-orange hover:underline min-h-[44px] flex items-center shrink-0">YouTube</a>
+            </div>
+          </article>
+
+          <!-- Short #09 -->
+          <article class="spring-card bg-brand-surface border border-white/10 hover:border-brand-orange/50 rounded-2xl overflow-hidden flex flex-col">
+            <div class="yt-facade relative w-full aspect-[9/16] bg-neutral-900 cursor-pointer group overflow-hidden" data-video-id="_0m9L7bpaKg" data-video-key="short09" role="button" tabindex="0" aria-label="Putar Judul Video 09">
+              <img src="https://i.ytimg.com/vi/_0m9L7bpaKg/hqdefault.jpg" onerror="this.style.opacity='0'" alt="Thumbnail Judul Video 09" width="480" height="360" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <div class="absolute inset-0 bg-black/30 flex items-center justify-center">
+                <span class="yt-play-btn w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-orange text-white flex items-center justify-center shadow-lg transition-all duration-300" aria-hidden="true">
+                  <svg class="w-5 h-5 sm:w-6 sm:h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 border border-white/15 text-xs font-bold text-white">#09</span>
+            </div>
+            <div class="p-3 sm:p-4 flex items-center justify-between gap-2">
+              <span data-video-title-target="short09" class="text-xs sm:text-sm font-semibold text-white truncate">Judul Video 09</span>
+              <a href="https://youtube.com/shorts/_0m9L7bpaKg" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-brand-orange hover:underline min-h-[44px] flex items-center shrink-0">YouTube</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION LAYANAN -->
+    <section aria-label="Layanan" class="py-16 sm:py-24 bg-brand-surface/50 border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+        <div class="mb-10">
+          <p class="text-sm font-bold uppercase tracking-wider text-brand-orange mb-2">
+            Jasa Kreatif
+          </p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white">
+            Layanan
+          </h2>
+          <p class="text-sm sm:text-base text-brand-muted mt-3 max-w-2xl">
+            Dikerjakan dengan CapCut, Canva, Affinity, dan OBS Studio agar file rapi, mudah direvisi, dan siap unggah ke seluruh kanal digital Anda.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <div class="spring-card bg-brand-dark border border-white/10 hover:border-brand-orange/50 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold tracking-wider text-brand-orange block mb-3">01</span>
+              <h3 class="text-xl font-bold text-white mb-2">Feed &amp; Carousel Instagram</h3>
+              <p class="text-sm text-brand-muted leading-relaxed">
+                Tata letak konten edukasi, promo properti, dan portofolio MUA dengan hierarki teks yang jelas agar mudah dibaca di layar ponsel.
+              </p>
+            </div>
+            <p class="text-xs font-medium text-brand-subtle mt-6 pt-4 border-t border-white/10">
+              Tools: Canva &bull; Affinity
+            </p>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="spring-card bg-brand-dark border border-white/10 hover:border-brand-orange/50 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold tracking-wider text-brand-orange block mb-3">02</span>
+              <h3 class="text-xl font-bold text-white mb-2">Poster &amp; Banner Event</h3>
+              <p class="text-sm text-brand-muted leading-relaxed">
+                Materi promosi kegiatan kampus, seminar, dan acara komunitas baik untuk format cetak maupun publikasi media sosial.
+              </p>
+            </div>
+            <p class="text-xs font-medium text-brand-subtle mt-6 pt-4 border-t border-white/10">
+              Tools: Affinity &bull; Canva
+            </p>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="spring-card bg-brand-dark border border-white/10 hover:border-brand-orange/50 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <span class="text-xs font-bold tracking-wider text-brand-orange block mb-3">03</span>
+              <h3 class="text-xl font-bold text-white mb-2">Video Editing &amp; Live Streaming</h3>
+              <p class="text-sm text-brand-muted leading-relaxed">
+                Pemotongan video talking-head, reels vertikal, perekaman layar, serta operasional live streaming dasar yang rapi untuk kebutuhan konten digital.
+              </p>
+            </div>
+            <p class="text-xs font-medium text-brand-subtle mt-6 pt-4 border-t border-white/10">
+              Tools: CapCut &bull; OBS Studio
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="relative z-10 border-t border-white/10 bg-brand-dark py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 flex flex-col lg:flex-row items-center justify-between gap-6">
+      <div class="text-center lg:text-left">
+        <p class="text-lg font-bold text-white">Ahmad Mihad Fadhli Robby <span class="text-brand-orange">/</span> Mi Creative</p>
+        <p class="text-sm text-brand-subtle mt-1">Malang, Jawa Timur &bull; Desainer Grafis Sosial Media &amp; Video Editor</p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+        <a href="https://wa.me/6281399446477?text=Halo%20Mihad%2C%20saya%20tertarik%20dengan%20jasa%20desain%2Fvideo%20editing%20Mi%20Creative." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-brand-orange hover:bg-brand-orangeDeep text-white text-sm font-semibold px-4 py-2 min-h-[44px] rounded-full transition-colors cursor-pointer">
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15s-.77.97-.94 1.17c-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.22 1.35.19 1.86.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+          </svg>
+          <span>Chat WhatsApp</span>
+        </a>
+        <a href="https://www.instagram.com/mihadfadhli/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-brand-surface hover:bg-brand-surfaceLight border border-white/15 text-white text-sm font-semibold px-4 py-2 min-h-[44px] rounded-full transition-colors cursor-pointer">
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm8.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+          </svg>
+          <span>Instagram @mihadfadhli</span>
+        </a>
+        <button type="button" onclick="openContactModal()" class="text-sm font-semibold text-brand-orange hover:underline px-2 min-h-[44px] flex items-center cursor-pointer">
+          Mulai Proyek
+        </button>
+        <p class="text-sm text-brand-subtle">&copy; 2026 Mi Creative</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL: KOLEKSI DESAIN PER PROYEK -->
+  <div id="collection-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="collection-title">
+    <div class="bg-brand-surface border border-white/15 rounded-2xl max-w-5xl w-full p-5 sm:p-8 relative shadow-2xl max-h-[90vh] flex flex-col">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-white/10">
+        <div>
+          <p id="collection-meta" class="text-xs font-bold uppercase tracking-wider text-brand-orange mb-1"></p>
+          <h3 id="collection-title" class="text-2xl sm:text-3xl font-bold text-white"></h3>
+        </div>
+        <button type="button" onclick="closeCollection()" aria-label="Tutup galeri proyek" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-orange text-white flex items-center justify-center cursor-pointer transition-colors shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div id="collection-case-study" class="hidden mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3 bg-brand-dark/80 border border-white/10 rounded-xl p-3.5 text-xs">
+        <div>
+          <p class="font-bold uppercase tracking-wider text-brand-orange mb-0.5">Kebutuhan</p>
+          <p id="cs-kebutuhan" class="text-brand-muted leading-relaxed"></p>
+        </div>
+        <div>
+          <p class="font-bold uppercase tracking-wider text-brand-orange mb-0.5">Peran Saya</p>
+          <p id="cs-peran" class="text-brand-muted leading-relaxed"></p>
+        </div>
+        <div>
+          <p class="font-bold uppercase tracking-wider text-brand-orange mb-0.5">Hasil</p>
+          <p id="cs-hasil" class="text-brand-muted leading-relaxed"></p>
+        </div>
+      </div>
+      <div id="collection-grid" class="mt-5 grid grid-cols-2 sm:grid-cols-3 gap-4 overflow-y-auto pr-1"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: LIGHTBOX PREVIEW DESAIN GRAFIS -->
+  <div id="lightbox-modal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4 bg-black/90 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="bg-brand-surface border border-white/15 rounded-2xl max-w-3xl w-full p-4 sm:p-6 relative shadow-2xl max-h-[92vh] overflow-y-auto">
+      <button type="button" onclick="closeLightbox()" aria-label="Tutup preview desain" class="absolute top-3 right-3 z-20 w-10 h-10 rounded-full bg-black/75 hover:bg-brand-orange text-white flex items-center justify-center cursor-pointer transition-colors">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div id="lightbox-stage" class="relative rounded-xl overflow-hidden bg-brand-dark border border-white/10 flex items-center justify-center min-h-[260px]">
+        <img id="lightbox-img" src="" alt="Preview desain grafis" class="w-full h-auto max-h-[66vh] object-contain mx-auto select-none">
+
+        <!-- Prev / Next Slide Buttons -->
+        <button type="button" id="lightbox-prev" onclick="slideLightbox(-1)" aria-label="Gambar sebelumnya" class="hidden absolute left-2 sm:left-3 top-1/2 -translate-y-1/2 z-10 w-11 h-11 rounded-full bg-black/70 hover:bg-brand-orange border border-white/20 text-white flex items-center justify-center cursor-pointer transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+          </svg>
+        </button>
+        <button type="button" id="lightbox-next" onclick="slideLightbox(1)" aria-label="Gambar berikutnya" class="hidden absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 z-10 w-11 h-11 rounded-full bg-black/70 hover:bg-brand-orange border border-white/20 text-white flex items-center justify-center cursor-pointer transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+          </svg>
+        </button>
+
+        <span id="lightbox-counter" class="hidden absolute bottom-3 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full bg-black/75 border border-white/15 text-xs font-semibold text-white"></span>
+      </div>
+
+      <div class="mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+        <div>
+          <p id="lightbox-category" class="text-xs font-bold uppercase tracking-wider text-brand-orange"></p>
+          <h3 id="lightbox-title" class="text-xl font-bold text-white mt-0.5"></h3>
+        </div>
+        <p id="lightbox-tools" class="text-xs font-medium text-brand-subtle"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: CONTACT FORM ("Mulai Proyek") -->
+  <div id="contact-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
+    <div class="bg-brand-surface border border-white/15 rounded-2xl max-w-md w-full p-6 sm:p-8 relative shadow-2xl max-h-[90vh] overflow-y-auto">
+      <button type="button" onclick="closeContactModal()" aria-label="Tutup form kontak" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <p class="text-xs font-bold uppercase tracking-wider text-brand-orange mb-1">Mulai Proyek</p>
+      <h3 id="contact-modal-title" class="text-2xl font-bold text-white mb-2">Diskusikan Kebutuhan Konten Anda</h3>
+      <p class="text-sm text-brand-subtle mb-6">Isi detail singkat di bawah ini, Mihad akan segera membalas.</p>
+
+      <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate class="space-y-4">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden" aria-hidden="true">
+          <label>Jangan isi kolom ini: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+        </p>
+        <div>
+          <label for="input-name" class="block text-sm font-medium text-white mb-1.5">Nama Lengkap</label>
+          <input type="text" id="input-name" name="name" required maxlength="80" autocomplete="name" placeholder="Contoh: Raka Pratama" class="w-full px-4 py-2.5 min-h-[44px] rounded-xl bg-brand-dark border border-white/20 text-white placeholder-neutral-500 focus:border-brand-orange focus:outline-none">
+        </div>
+        <div>
+          <label for="input-contact" class="block text-sm font-medium text-white mb-1.5">Email atau Nomor WhatsApp</label>
+          <input type="text" id="input-contact" name="contact" required maxlength="100" autocomplete="email tel" placeholder="nama@email.com atau 0812..." class="w-full px-4 py-2.5 min-h-[44px] rounded-xl bg-brand-dark border border-white/20 text-white placeholder-neutral-500 focus:border-brand-orange focus:outline-none">
+        </div>
+        <div>
+          <label for="input-service" class="block text-sm font-medium text-white mb-1.5">Jenis Layanan</label>
+          <select id="input-service" name="service" required class="w-full px-4 py-2.5 min-h-[44px] rounded-xl bg-brand-dark border border-white/20 text-white focus:border-brand-orange focus:outline-none">
+            <option value="">Pilih layanan...</option>
+            <option value="Editing Video Talking-Head / Reels">Editing Video Talking-Head / Reels</option>
+            <option value="Desain Feed & Carousel Sosial Media">Desain Feed &amp; Carousel Sosial Media</option>
+            <option value="Poster & Branding Event">Poster &amp; Branding Event</option>
+            <option value="Paket Konten Lengkap">Paket Konten Lengkap</option>
+          </select>
+        </div>
+        <div>
+          <label for="input-brief" class="block text-sm font-medium text-white mb-1.5">Pesan / Ringkasan Proyek</label>
+          <textarea id="input-brief" name="brief" rows="3" required maxlength="600" placeholder="Contoh: Butuh edit 4 video reels edukasi per minggu" class="w-full px-4 py-2.5 rounded-xl bg-brand-dark border border-white/20 text-white placeholder-neutral-500 focus:border-brand-orange focus:outline-none resize-none"></textarea>
+        </div>
+
+        <!-- Inline Error & Success Feedback -->
+        <div id="form-feedback" class="hidden text-sm rounded-xl px-4 py-3" role="status" aria-live="polite"></div>
+
+        <button type="submit" id="contact-submit-btn" class="w-full bg-brand-orange hover:bg-brand-orangeDeep disabled:opacity-60 disabled:cursor-not-allowed text-white font-semibold py-3 min-h-[44px] rounded-full transition-colors cursor-pointer">
+          Kirim Pesan
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // Judul Video (Format: "[Jenis] - [Konteks]")
+    // =========================================================================
+    const VIDEO_TITLES = {
+      featured: 'Talking-Head Landscape - Profil Pendidikan & Karier',
+      short01: 'Reels - Konten Travel Umroh',
+      short02: 'Reels Talking-Head - Edukasi MUA & Foundation',
+      short03: 'Reels Talking-Head - Opini Produk MUA',
+      short04: 'Reels Talking-Head - Storytelling MUA',
+      short05: 'Reels Talking-Head - Edukasi Storytelling',
+      short06: 'Reels Properti - Review Rumah & Promo Kanopi',
+      short07: 'Reels Properti - Tour Rumah Kota Wisata Cibubur',
+      short08: 'Reels - Perjalanan Travel Umroh',
+      short09: 'Reels Profil - Edukasi Sektor Energi'
+    };
+
+    // Sinkronkan judul video ke label, aria-label tombol putar, dan alt thumbnail
+    document.querySelectorAll('[data-video-key]').forEach(facade => {
+      const key = facade.getAttribute('data-video-key');
+      const title = VIDEO_TITLES[key];
+      if (!title) return;
+      facade.setAttribute('aria-label', 'Putar ' + title);
+      const thumb = facade.querySelector('img');
+      if (thumb) thumb.setAttribute('alt', 'Thumbnail ' + title);
+    });
+    document.querySelectorAll('[data-video-title-target]').forEach(el => {
+      const key = el.getAttribute('data-video-title-target');
+      if (VIDEO_TITLES[key]) el.textContent = VIDEO_TITLES[key];
+    });
+
+    // Lazy-loading YouTube Facade: play inline on HTTP/HTTPS, graceful fallback on file://
+    function mountYouTubeIframe(facade, videoId) {
+      const iframe = document.createElement('iframe');
+      iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&playsinline=1`;
+      iframe.title = facade.getAttribute('aria-label') || 'Preview Video YouTube';
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.allowFullscreen = true;
+      iframe.className = 'w-full h-full border-0';
+
+      facade.innerHTML = '';
+      facade.classList.remove('cursor-pointer', 'group');
+      facade.removeAttribute('role');
+      facade.removeAttribute('tabindex');
+      facade.appendChild(iframe);
+    }
+
+    function activateYouTubeEmbed(facade) {
+      const videoId = facade.getAttribute('data-video-id');
+      if (!videoId) return;
+
+      // YouTube Error 153 occurs when opened directly via file:// (no HTTP Origin/Referer)
+      if (window.location.protocol === 'file:') {
+        const ytUrl = `https://www.youtube.com/watch?v=${videoId}`;
+        facade.classList.remove('cursor-pointer', 'group');
+        facade.innerHTML = `
+          <div class="w-full h-full bg-brand-dark/95 flex flex-col items-center justify-center p-4 text-center gap-3">
+            <p class="text-xs sm:text-sm font-semibold text-white">Pemutar inline butuh server lokal / hosting</p>
+            <p class="text-[11px] sm:text-xs text-brand-subtle leading-relaxed max-w-xs">YouTube memblokir embed pada mode <code class="text-brand-orange">file://</code> (Error 153). Video akan langsung terputar di halaman saat dibuka via localhost, GitHub Pages, Netlify, atau Vercel.</p>
+            <div class="flex flex-wrap items-center justify-center gap-2 mt-1">
+              <a href="${ytUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-brand-orange hover:bg-brand-orangeDeep text-white text-xs font-semibold transition-colors">Putar di YouTube</a>
+              <button type="button" class="retry-embed-btn px-3.5 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-medium transition-colors cursor-pointer">Coba Embed</button>
+            </div>
+          </div>
+        `;
+        const retryBtn = facade.querySelector('.retry-embed-btn');
+        if (retryBtn) {
+          retryBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            mountYouTubeIframe(facade, videoId);
+          });
+        }
+        return;
+      }
+
+      mountYouTubeIframe(facade, videoId);
+    }
+
+    document.querySelectorAll('.yt-facade').forEach(facade => {
+      facade.addEventListener('click', () => activateYouTubeEmbed(facade));
+      facade.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          activateYouTubeEmbed(facade);
+        }
+      });
+    });
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isExpanded = mobileMenuBtn.getAttribute('aria-expanded') === 'true';
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isExpanded));
+      mobileNav.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Header glass pill contrast on scroll
+    const glassPill = document.getElementById('glass-pill');
+    window.addEventListener('scroll', () => {
+      if (!glassPill) return;
+      if (window.scrollY > 40) {
+        glassPill.classList.add('is-scrolled');
+      } else {
+        glassPill.classList.remove('is-scrolled');
+      }
+    });
+
+    // Hero Scroll-Cover Stacking (sticky parallax with requestAnimationFrame)
+    const heroSection = document.getElementById('beranda');
+    const heroInner = document.getElementById('hero-inner');
+    const heroDim = document.getElementById('hero-dim');
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let heroTicking = false;
+
+    function updateHeroParallax() {
+      heroTicking = false;
+      if (prefersReducedMotion || !heroSection || !heroInner || !heroDim) return;
+
+      const heroHeight = heroSection.offsetHeight || window.innerHeight;
+      const progress = Math.min(1, Math.max(0, window.scrollY / heroHeight));
+
+      heroInner.style.transform = `translate3d(0, ${progress * 60}px, 0) scale(${1 - progress * 0.08})`;
+      heroInner.style.opacity = `${1 - progress * 0.65}`;
+      heroDim.style.opacity = `${progress * 0.65}`;
+    }
+
+    function requestHeroParallax() {
+      if (!heroTicking) {
+        heroTicking = true;
+        window.requestAnimationFrame(updateHeroParallax);
+      }
+    }
+
+    if (!prefersReducedMotion) {
+      window.addEventListener('scroll', requestHeroParallax, { passive: true });
+      window.addEventListener('resize', requestHeroParallax, { passive: true });
+      updateHeroParallax();
+    }
+
+    // Hero 3D Auto-Flip Animation (loops smoothly while Hero is visible)
+    const heroFlipInner = document.getElementById('hero-flip-inner');
+    let heroFlipTimer = null;
+
+    function toggleHeroFlip(resetTimer = false) {
+      if (!heroFlipInner) return;
+      heroFlipInner.classList.toggle('is-flipped');
+      if (resetTimer && !prefersReducedMotion) {
+        startHeroAutoFlip();
+      }
+    }
+
+    function startHeroAutoFlip() {
+      stopHeroAutoFlip();
+      if (prefersReducedMotion || !heroFlipInner) return;
+      heroFlipTimer = setInterval(() => {
+        heroFlipInner.classList.toggle('is-flipped');
+      }, 3200);
+    }
+
+    function stopHeroAutoFlip() {
+      if (heroFlipTimer) {
+        clearInterval(heroFlipTimer);
+        heroFlipTimer = null;
+      }
+    }
+
+    if (heroFlipInner) {
+      const flipBtn = document.getElementById('hero-flip-btn');
+      if (flipBtn) {
+        flipBtn.onclick = () => toggleHeroFlip(true);
+      }
+      if (prefersReducedMotion) {
+        heroFlipInner.classList.add('is-flipped');
+      } else {
+        setTimeout(() => heroFlipInner.classList.add('is-flipped'), 500);
+        if ('IntersectionObserver' in window && heroSection) {
+          const heroObs = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) startHeroAutoFlip();
+              else stopHeroAutoFlip();
+            });
+          }, { threshold: 0.25 });
+          heroObs.observe(heroSection);
+        } else {
+          startHeroAutoFlip();
+        }
+      }
+    }
+
+    // Smooth Scroll-Reveal Animations for headings, text, and cards
+    const revealTargets = document.querySelectorAll(
+      '#software h2, #software p, #software .group, ' +
+      '#portofolio-desain h2, #portofolio-desain p, #portofolio-desain article, ' +
+      '#karya h2, #karya h3, #karya article, ' +
+      '#tentang h2, #tentang p, #tentang li, section[aria-label="Layanan"] h2, section[aria-label="Layanan"] > div > div > p, section[aria-label="Layanan"] .grid > div'
+    );
+    revealTargets.forEach((el, idx) => {
+      el.classList.add('reveal-on-scroll');
+      if (el.tagName === 'ARTICLE' || el.classList.contains('group')) {
+        el.style.transitionDelay = `${(idx % 6) * 60}ms`;
+      }
+    });
+
+    if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+      const revealObs = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+      revealTargets.forEach(el => revealObs.observe(el));
+    } else {
+      revealTargets.forEach(el => el.classList.add('is-visible'));
+    }
+// Grouped Design Portfolio Collections
+    // =========================================================================
+    // [ISI ALT DESAIN & STUDI KASUS PROYEK DI SINI]
+    // - Ubah field "alt" tiap item untuk deskripsi yang lebih spesifik (hindari kata "gambar"/"foto")
+    // - Untuk FIA 2026, SATYAVERA, dan AKSARA KARYA: isi "kebutuhan", "peran", "hasil"
+    //   (blok otomatis tersembunyi selama masih diawali "[ISI:")
+    // =========================================================================
+    const DESIGN_COLLECTIONS = {"AKSARA KARYA":{"tools":"Canva \u0026 Affinity","items":[{"src":"assets/img/design/design-01.webp","title":"AKSARA KARYA 1","alt":"Desain AKSARA KARYA nomor 1"},{"src":"assets/img/design/design-02.webp","title":"AKSARA KARYA 2","alt":"Desain AKSARA KARYA nomor 2"},{"src":"assets/img/design/design-03.webp","title":"AKSARA KARYA 3","alt":"Desain AKSARA KARYA nomor 3"},{"src":"assets/img/design/design-04.webp","title":"AKSARA KARYA 4","alt":"Desain AKSARA KARYA nomor 4"},{"src":"assets/img/design/design-05.webp","title":"AKSARA KARYA 5","alt":"Desain AKSARA KARYA nomor 5"},{"src":"assets/img/design/design-06.webp","title":"AKSARA KARYA 6","alt":"Desain AKSARA KARYA nomor 6"},{"src":"assets/img/design/design-07.webp","title":"AKSARA KARYA 7","alt":"Desain AKSARA KARYA nomor 7"},{"src":"assets/img/design/design-08.webp","title":"AKSARA KARYA 8","alt":"Desain AKSARA KARYA nomor 8"},{"src":"assets/img/design/design-09.webp","title":"AKSARA KARYA 9","alt":"Desain AKSARA KARYA nomor 9"}],"desc":"Feed edukasi, konten amalan, dan pamflet media sosial.","cover":"assets/img/design/design-04.webp","caseStudy":{"kebutuhan":"[ISI: Kebutuhan proyek AKSARA KARYA]","peran":"[ISI: Peran saya di proyek AKSARA KARYA]","hasil":"[ISI: Hasil yang dicapai di proyek AKSARA KARYA]"}},"AL MUHASIBI":{"tools":"Canva \u0026 Affinity","items":[{"src":"assets/img/design/design-10.webp","title":"AL MUHASIBI 1","alt":"Desain AL MUHASIBI nomor 1"},{"src":"assets/img/design/design-11.webp","title":"AL MUHASIBI 2","alt":"Desain AL MUHASIBI nomor 2"},{"src":"assets/img/design/design-12.webp","title":"AL MUHASIBI 3","alt":"Desain AL MUHASIBI nomor 3"}],"desc":"Desain konten sosial media dan materi publikasi Al Muhasibi.","cover":"assets/img/design/design-10.webp"},"FIA 2026":{"tools":"Affinity \u0026 Canva","items":[{"src":"assets/img/design/design-13.webp","title":"FIA 2026 1","alt":"Desain FIA 2026 nomor 1"},{"src":"assets/img/design/design-14.webp","title":"FIA 2026 2","alt":"Desain FIA 2026 nomor 2"},{"src":"assets/img/design/design-15.webp","title":"FIA 2026 3","alt":"Desain FIA 2026 nomor 3"},{"src":"assets/img/design/design-16.webp","title":"FIA 2026 4","alt":"Desain FIA 2026 nomor 4"},{"src":"assets/img/design/design-17.webp","title":"FIA 2026 5","alt":"Desain FIA 2026 nomor 5"},{"src":"assets/img/design/design-18.webp","title":"FIA 2026 6","alt":"Desain FIA 2026 nomor 6"},{"src":"assets/img/design/design-19.webp","title":"FIA 2026 7","alt":"Desain FIA 2026 nomor 7"},{"src":"assets/img/design/design-20.webp","title":"FIA 2026 8","alt":"Desain FIA 2026 nomor 8"},{"src":"assets/img/design/design-21.webp","title":"FIA 2026 9","alt":"Desain FIA 2026 nomor 9"},{"src":"assets/img/design/design-22.webp","title":"FIA 2026 10","alt":"Desain FIA 2026 nomor 10"},{"src":"assets/img/design/design-23.webp","title":"FIA 2026 11","alt":"Desain FIA 2026 nomor 11"},{"src":"assets/img/design/design-24.webp","title":"FIA 2026 12","alt":"Desain FIA 2026 nomor 12"},{"src":"assets/img/design/design-25.webp","title":"FIA 2026 13","alt":"Desain FIA 2026 nomor 13"},{"src":"assets/img/design/design-26.webp","title":"FIA 2026 14","alt":"Desain FIA 2026 nomor 14"},{"src":"assets/img/design/design-27.webp","title":"FIA 2026 15","alt":"Desain FIA 2026 nomor 15"},{"src":"assets/img/design/design-28.webp","title":"FIA 2026 16","alt":"Desain FIA 2026 nomor 16"},{"src":"assets/img/design/design-29.webp","title":"FIA 2026 17","alt":"Desain FIA 2026 nomor 17"},{"src":"assets/img/design/design-30.webp","title":"FIA 2026 18","alt":"Desain FIA 2026 nomor 18"},{"src":"assets/img/design/design-31.webp","title":"FIA 2026 19","alt":"Desain FIA 2026 nomor 19"},{"src":"assets/img/design/design-32.webp","title":"FIA 2026 20","alt":"Desain FIA 2026 nomor 20"},{"src":"assets/img/design/design-33.webp","title":"FIA 2026 21","alt":"Desain FIA 2026 nomor 21"},{"src":"assets/img/design/design-34.webp","title":"FIA 2026 22","alt":"Desain FIA 2026 nomor 22"},{"src":"assets/img/design/design-35.webp","title":"FIA 2026 23","alt":"Desain FIA 2026 nomor 23"}],"desc":"Poster, feed lomba MFQ, banner, sertifikat, dan aset event FIA 2026.","cover":"assets/img/design/design-32.webp","caseStudy":{"kebutuhan":"[ISI: Kebutuhan proyek FIA 2026]","peran":"[ISI: Peran saya di proyek FIA 2026]","hasil":"[ISI: Hasil yang dicapai di proyek FIA 2026]"}},"NAKSIR":{"tools":"Canva \u0026 Affinity","items":[{"src":"assets/img/design/design-36.webp","title":"NAKSIR 1","alt":"Desain NAKSIR nomor 1"},{"src":"assets/img/design/design-37.webp","title":"NAKSIR 2","alt":"Desain NAKSIR nomor 2"},{"src":"assets/img/design/design-38.webp","title":"NAKSIR 3","alt":"Desain NAKSIR nomor 3"}],"desc":"Desain feed dan materi visual kampanye Naksir.","cover":"assets/img/design/design-36.webp"},"SYAUQY":{"tools":"Affinity \u0026 Canva","items":[{"src":"assets/img/design/design-39.webp","title":"SYAUQY 1","alt":"Desain SYAUQY nomor 1"},{"src":"assets/img/design/design-40.webp","title":"SYAUQY 2","alt":"Desain SYAUQY nomor 2"},{"src":"assets/img/design/design-41.webp","title":"SYAUQY 3","alt":"Desain SYAUQY nomor 3"},{"src":"assets/img/design/design-42.webp","title":"SYAUQY 4","alt":"Desain SYAUQY nomor 4"},{"src":"assets/img/design/design-43.webp","title":"SYAUQY 5","alt":"Desain SYAUQY nomor 5"}],"desc":"Baliho, banner haflah, live report, dan ucapan Syauqy.","cover":"assets/img/design/design-43.webp"},"SATYAVERA":{"tools":"Canva \u0026 Affinity","items":[{"src":"assets/img/design/design-44.webp","title":"SATYAVERA 1","alt":"Desain SATYAVERA nomor 1"},{"src":"assets/img/design/design-45.webp","title":"SATYAVERA 2","alt":"Desain SATYAVERA nomor 2"},{"src":"assets/img/design/design-46.webp","title":"SATYAVERA 3","alt":"Desain SATYAVERA nomor 3"},{"src":"assets/img/design/design-47.webp","title":"SATYAVERA 4","alt":"Desain SATYAVERA nomor 4"},{"src":"assets/img/design/design-48.webp","title":"SATYAVERA 5","alt":"Desain SATYAVERA nomor 5"},{"src":"assets/img/design/design-49.webp","title":"SATYAVERA 6","alt":"Desain SATYAVERA nomor 6"},{"src":"assets/img/design/design-50.webp","title":"SATYAVERA 7","alt":"Desain SATYAVERA nomor 7"},{"src":"assets/img/design/design-51.webp","title":"SATYAVERA 8","alt":"Desain SATYAVERA nomor 8"},{"src":"assets/img/design/design-52.webp","title":"SATYAVERA 9","alt":"Desain SATYAVERA nomor 9"},{"src":"assets/img/design/design-53.webp","title":"SATYAVERA 10","alt":"Desain SATYAVERA nomor 10"},{"src":"assets/img/design/design-54.webp","title":"SATYAVERA 11","alt":"Desain SATYAVERA nomor 11"},{"src":"assets/img/design/design-55.webp","title":"SATYAVERA 12","alt":"Desain SATYAVERA nomor 12"}],"desc":"Desain feed, pamflet pengukuhan, dan konten visual Satyavera.","cover":"assets/img/design/design-44.webp","caseStudy":{"kebutuhan":"[ISI: Kebutuhan proyek SATYAVERA]","peran":"[ISI: Peran saya di proyek SATYAVERA]","hasil":"[ISI: Hasil yang dicapai di proyek SATYAVERA]"}}};
+    const collectionModal = document.getElementById('collection-modal');
+    const collectionTitle = document.getElementById('collection-title');
+    const collectionMeta = document.getElementById('collection-meta');
+    const collectionGrid = document.getElementById('collection-grid');
+
+    function openCollection(category) {
+      const col = DESIGN_COLLECTIONS[category];
+      if (!col) return;
+      collectionTitle.textContent = category;
+      collectionMeta.textContent = col.items.length + ' Karya Desain \u2022 ' + col.tools;
+
+      const csBox = document.getElementById('collection-case-study');
+      if (csBox) {
+        const cs = col.caseStudy;
+        const hasValidCs = cs &&
+          cs.kebutuhan && !cs.kebutuhan.includes('[ISI:') &&
+          cs.peran && !cs.peran.includes('[ISI:') &&
+          cs.hasil && !cs.hasil.includes('[ISI:');
+        if (hasValidCs) {
+          document.getElementById('cs-kebutuhan').textContent = cs.kebutuhan;
+          document.getElementById('cs-peran').textContent = cs.peran;
+          document.getElementById('cs-hasil').textContent = cs.hasil;
+          csBox.classList.remove('hidden');
+        } else {
+          csBox.classList.add('hidden');
+        }
+      }
+
+      collectionGrid.innerHTML = '';
+
+      col.items.forEach((item, index) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'spring-card reveal-on-scroll group relative bg-brand-dark border border-white/10 hover:border-brand-orange/60 rounded-xl overflow-hidden text-left cursor-pointer flex flex-col';
+        btn.style.transitionDelay = (index * 35) + 'ms';
+        btn.setAttribute('data-title', item.title);
+        btn.setAttribute('data-category', category);
+        btn.setAttribute('data-tools', col.tools);
+        btn.setAttribute('data-full-src', item.src);
+        btn.onclick = function() { openLightbox(this, category, index); };
+
+        const itemAlt = item.alt || item.title;
+        btn.innerHTML = '<div class="w-full aspect-[4/5] bg-brand-surface overflow-hidden relative">' +
+          '<img src="' + item.src + '" alt="' + itemAlt + '" width="600" height="750" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">' +
+          '<span class="absolute bottom-2 right-2 px-2.5 py-1 rounded-full bg-black/75 border border-white/15 text-[11px] font-semibold text-white">Perbesar</span>' +
+          '</div>' +
+          '<div class="p-3"><p class="text-xs sm:text-sm font-semibold text-white truncate">' + item.title + '</p></div>';
+        collectionGrid.appendChild(btn);
+        if (prefersReducedMotion) { btn.classList.add('is-visible'); } else { requestAnimationFrame(() => btn.classList.add('is-visible')); }
+      });
+
+      collectionModal.classList.remove('hidden');
+      collectionModal.classList.add('flex');
+    }
+
+    function closeCollection() {
+      collectionModal.classList.add('hidden');
+      collectionModal.classList.remove('flex');
+    }
+
+    collectionModal.addEventListener('click', (e) => {
+      if (e.target === collectionModal) closeCollection();
+    });
+
+    // Contact Modal
+    const contactModal = document.getElementById('contact-modal');
+    const contactForm = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+
+    // Lightbox Modal with Side-Slide Navigation
+    const lightboxModal = document.getElementById('lightbox-modal');
+    const lightboxStage = document.getElementById('lightbox-stage');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+    const lightboxCategory = document.getElementById('lightbox-category');
+    const lightboxTools = document.getElementById('lightbox-tools');
+    const lightboxPrev = document.getElementById('lightbox-prev');
+    const lightboxNext = document.getElementById('lightbox-next');
+    const lightboxCounter = document.getElementById('lightbox-counter');
+
+    let activeSlideCategory = null;
+    let activeSlideIndex = 0;
+
+    function renderLightboxSlide(animate = false) {
+      if (!activeSlideCategory || !DESIGN_COLLECTIONS[activeSlideCategory]) return;
+      const col = DESIGN_COLLECTIONS[activeSlideCategory];
+      const item = col.items[activeSlideIndex];
+      if (!item) return;
+
+      const updateContent = () => {
+        lightboxImg.src = item.src;
+        lightboxImg.alt = item.alt || item.title;
+        lightboxTitle.textContent = item.title;
+        lightboxCategory.textContent = activeSlideCategory;
+        lightboxTools.textContent = 'Tools: ' + col.tools;
+        lightboxCounter.textContent = (activeSlideIndex + 1) + ' / ' + col.items.length;
+        lightboxImg.classList.remove('is-switching');
+      };
+
+      if (animate && !prefersReducedMotion) {
+        lightboxImg.classList.add('is-switching');
+        setTimeout(updateContent, 160);
+      } else {
+        updateContent();
+      }
+    }
+
+    function slideLightbox(delta) {
+      if (!activeSlideCategory || !DESIGN_COLLECTIONS[activeSlideCategory]) return;
+      const total = DESIGN_COLLECTIONS[activeSlideCategory].items.length;
+      if (total <= 1) return;
+      activeSlideIndex = (activeSlideIndex + delta + total) % total;
+      renderLightboxSlide(true);
+    }
+
+    function openLightbox(btn, category = null, index = 0) {
+      if (category && DESIGN_COLLECTIONS[category]) {
+        activeSlideCategory = category;
+        activeSlideIndex = index;
+        const hasMultiple = DESIGN_COLLECTIONS[category].items.length > 1;
+        lightboxPrev.classList.toggle('hidden', !hasMultiple);
+        lightboxNext.classList.toggle('hidden', !hasMultiple);
+        lightboxCounter.classList.toggle('hidden', !hasMultiple);
+        renderLightboxSlide(false);
+      } else {
+        activeSlideCategory = null;
+        lightboxPrev.classList.add('hidden');
+        lightboxNext.classList.add('hidden');
+        lightboxCounter.classList.add('hidden');
+        lightboxImg.src = btn.getAttribute('data-full-src') || '';
+        lightboxImg.alt = btn.getAttribute('data-title') || 'Preview desain grafis';
+        lightboxTitle.textContent = btn.getAttribute('data-title') || '';
+        lightboxCategory.textContent = btn.getAttribute('data-category') || '';
+        lightboxTools.textContent = 'Tools: ' + (btn.getAttribute('data-tools') || '');
+      }
+      lightboxModal.classList.remove('hidden');
+      lightboxModal.classList.add('flex');
+    }
+
+    function closeLightbox() {
+      lightboxModal.classList.add('hidden');
+      lightboxModal.classList.remove('flex');
+      lightboxImg.src = '';
+    }
+
+    // Touch swipe support inside Lightbox
+    let touchStartX = 0;
+    if (lightboxStage) {
+      lightboxStage.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0].screenX;
+      }, { passive: true });
+      lightboxStage.addEventListener('touchend', (e) => {
+        const diff = e.changedTouches[0].screenX - touchStartX;
+        if (Math.abs(diff) > 45) {
+          slideLightbox(diff < 0 ? 1 : -1);
+        }
+      }, { passive: true });
+    }
+
+    function openContactModal() {
+      formFeedback.classList.add('hidden');
+      contactModal.classList.remove('hidden');
+      contactModal.classList.add('flex');
+      document.getElementById('input-name').focus();
+    }
+
+    function closeContactModal() {
+      contactModal.classList.add('hidden');
+      contactModal.classList.remove('flex');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (!lightboxModal.classList.contains('hidden')) {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); slideLightbox(-1); return; }
+        if (e.key === 'ArrowRight') { e.preventDefault(); slideLightbox(1); return; }
+      }
+      if (e.key === 'Escape') {
+        closeContactModal();
+        if (!lightboxModal.classList.contains('hidden')) { closeLightbox(); } else { closeCollection(); }
+      }
+    });
+
+    contactModal.addEventListener('click', (e) => {
+      if (e.target === contactModal) closeContactModal();
+    });
+
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+
+    contactModal.addEventListener('click', (e) => {
+      if (e.target === contactModal) closeContactModal();
+    });
+
+    // Contact Form Validation & Netlify Forms Submission
+    const contactSubmitBtn = document.getElementById('contact-submit-btn');
+
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const name = document.getElementById('input-name').value.trim();
+      const contact = document.getElementById('input-contact').value.trim();
+      const service = document.getElementById('input-service').value.trim();
+      const brief = document.getElementById('input-brief').value.trim();
+
+      formFeedback.classList.remove(
+        'hidden',
+        'bg-red-500/20', 'text-red-200', 'border-red-500/40',
+        'bg-emerald-500/20', 'text-emerald-200', 'border-emerald-500/40',
+        'border'
+      );
+
+      if (!name || !contact || !service || !brief) {
+        formFeedback.textContent = 'Mohon lengkapi nama, email/WhatsApp, jenis layanan, dan ringkasan proyek Anda.';
+        formFeedback.classList.add('bg-red-500/20', 'text-red-200', 'border', 'border-red-500/40');
+        return;
+      }
+
+      if (contactSubmitBtn) {
+        contactSubmitBtn.disabled = true;
+        contactSubmitBtn.textContent = 'Mengirim...';
+      }
+
+      try {
+        const response = await fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(new FormData(contactForm)).toString()
+        });
+
+        if (response.ok) {
+          formFeedback.textContent = 'Terima kasih! Pesan Anda sudah terkirim. Mihad akan segera menghubungi Anda melalui ' + contact + '.';
+          formFeedback.classList.add('bg-emerald-500/20', 'text-emerald-200', 'border', 'border-emerald-500/40');
+          contactForm.reset();
+        } else {
+          throw new Error('HTTP ' + response.status);
+        }
+      } catch (err) {
+        formFeedback.innerHTML = 'Pesan gagal terkirim. Silakan hubungi langsung lewat <a href="https://wa.me/6281399446477?text=Halo%20Mihad%2C%20saya%20tertarik%20dengan%20jasa%20desain%2Fvideo%20editing%20Mi%20Creative." target="_blank" rel="noopener noreferrer" class="underline font-semibold text-white hover:text-brand-orange">WhatsApp (081399446477)</a>.';
+        formFeedback.classList.add('bg-red-500/20', 'text-red-200', 'border', 'border-red-500/40');
+      } finally {
+        if (contactSubmitBtn) {
+          contactSubmitBtn.disabled = false;
+          contactSubmitBtn.textContent = 'Kirim Pesan';
+        }
+      }
+    });
+  </script>
+</body>
+</html>
